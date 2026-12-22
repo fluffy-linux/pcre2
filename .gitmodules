@@ -1,3 +1,0 @@
-[submodule "deps/sljit"]
-	path = deps/sljit
-	url = ../sljit.git
